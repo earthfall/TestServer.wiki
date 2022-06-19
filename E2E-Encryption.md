@@ -10,3 +10,13 @@ ref: [What is end-to-end encryption & how does it work?](https://www.preveil.com
 2. Alice wants to send Bob an encrypted message. She uses Bob’s public key to encrypt her message to him.
 3. When Bob receives the message, he uses his private key on his device to decrypt the message from Alice.
 4. When Bob wants to reply, he simply repeats the process, encrypting his message to Alice using Alice’s public key.
+
+# iCloud Case
+ref: [iCloud Security Overview](https://support.apple.com/en-us/HT202303)
+
+> For additional privacy and security, many Apple services use end-to-end encryption, which encrypts your information using keys derived from your devices and your device passcode, which only you know. This means that only you can decrypt and access your information, and only on trusted devices where you’re signed in with your Apple ID. 
+
+> End-to-end encryption requires [two-factor authentication for your Apple ID](https://support.apple.com/kb/HT204915) and a passcode set on your devices. Some features using end-to-end encryption may require up-to-date software.
+
+# Envelope Encryption
+https://cloud.google.com/kms/docs/envelope-encryption
